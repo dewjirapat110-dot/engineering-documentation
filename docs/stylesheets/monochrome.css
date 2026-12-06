@@ -1,0 +1,112 @@
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #fafafa;
+  --md-default-fg-color: #222;
+  --md-default-fg-color--light: #444;
+  --md-default-fg-color--lighter: #666;
+  --md-default-fg-color--lightest: #dedede;
+  --md-primary-fg-color: #181818;
+  --md-primary-bg-color: #fff;
+  --md-accent-fg-color: #555;
+  --md-typeset-a-color: #222;
+  --md-code-bg-color: #efefef;
+  --md-code-fg-color: #242424;
+  --project-surface: #fff;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #161616;
+  --md-default-fg-color: #ebebeb;
+  --md-default-fg-color--light: #ccc;
+  --md-default-fg-color--lighter: #aaa;
+  --md-default-fg-color--lightest: #393939;
+  --md-primary-fg-color: #202020;
+  --md-primary-bg-color: #fff;
+  --md-accent-fg-color: #bbb;
+  --md-typeset-a-color: #f3f3f3;
+  --md-code-bg-color: #222;
+  --md-code-fg-color: #eaeaea;
+  --project-surface: #1d1d1d;
+}
+
+:root {
+  --md-text-font: system-ui;
+  --md-code-font: ui-monospace;
+}
+
+.md-grid {
+  max-width: 72rem;
+}
+
+.md-typeset h1,
+.md-typeset h2 {
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+  letter-spacing: -.035em;
+}
+
+.md-typeset a:not(.md-button, .headerlink) {
+  text-decoration: underline;
+  text-decoration-thickness: .07em;
+  text-underline-offset: .18em;
+}
+
+.md-typeset pre .highlight,
+.md-typeset .highlight {
+  filter: grayscale(1);
+}
+
+.md-typeset .admonition {
+  border-color: var(--md-default-fg-color--lighter);
+}
+
+.md-typeset .admonition-title,
+.md-typeset .admonition-title::before {
+  filter: grayscale(1);
+}
+
+.md-typeset .arithmatex {
+  overflow-x: auto;
+}
+
+.md-typeset .intro {
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  padding: clamp(1rem, 5vw, 4rem) 0 clamp(1rem, 3vw, 2rem);
+}
+
+.md-typeset .intro h1 {
+  font-size: clamp(2.1rem, 5.4vw, 4rem);
+  line-height: 1.04;
+  margin: 0 0 .3em;
+}
+
+.md-typeset .intro p {
+  color: var(--md-default-fg-color--light);
+  max-width: 37rem;
+  font-size: 1rem;
+}
+
+.md-typeset .project-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .4rem;
+  background: var(--project-surface);
+  padding: clamp(1rem, 3vw, 1.6rem);
+  max-width: 38rem;
+}
+
+.md-typeset .project-card h3 {
+  margin-top: 0;
+  font-weight: 650;
+}
+
+.md-typeset .project-specs {
+  color: var(--md-default-fg-color--light);
+  font-family: ui-monospace, monospace;
+  font-size: .68rem;
+  letter-spacing: .04em;
+}
+
+.md-typeset .md-button:focus-visible,
+.md-typeset a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

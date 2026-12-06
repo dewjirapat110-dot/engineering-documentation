@@ -1,0 +1,73 @@
+site_name: "Jirapat | Engineering Documentation"
+site_description: Engineering project notes in power electronics, embedded firmware, and digital control.
+site_url: https://dewjirapat110-dot.github.io/engineering-documentation/
+repo_url: https://github.com/dewjirapat110-dot/engineering-documentation
+repo_name: engineering-documentation
+strict: true
+
+theme:
+  name: material
+  language: en
+  font: false
+  icon:
+    logo: material/chip
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.expand
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+
+plugins:
+  - search:
+      lang: en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+extra_css:
+  - stylesheets/monochrome.css
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js
+
+nav:
+  - Home: index.md
+  - DC-DC Boost Converter:
+      - Project overview: boost/index.md
+      - Design requirements: boost/requirements.md
+      - Operating principles: boost/operating-principles.md
+      - Mathematical derivations: boost/derivations.md
+      - Component selection:
+          - Inductor: boost/inductor.md
+          - Capacitors: boost/capacitors.md
+          - MOSFET: boost/mosfet.md
+          - Diode: boost/diode.md
+      - LTspice simulation: boost/simulation.md
+      - MCU firmware: boost/firmware.md
+      - Digital feedback control: boost/digital-control.md
+      - Hardware implementation: boost/hardware.md
+      - Experimental results: boost/results.md
