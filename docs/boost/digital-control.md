@@ -7,9 +7,11 @@ The voltage loop compares the ADC-derived output voltage with a ramped reference
 One candidate implementation integrates the voltage error with a fixed update period $T_c$:
 
 $$
+
 e[k] = V_\mathrm{ref}[k]-V_\mathrm{out}[k],\qquad
 u[k] = d_\mathrm{ff}[k]+K_pe[k]+x[k],\qquad
 d[k]=\operatorname{clamp}(u[k],D_\min,D_\max).
+
 $$
 
 Update the integrator by $K_iT_c e[k]$ when the command is within its limits or when the error drives it back from saturation. Hold it otherwise to reduce windup. Optional input-voltage feedforward can start from $d_\mathrm{ff}=1-V_\mathrm{in}/V_\mathrm{ref}$ when the reference is valid, with startup and duty bounds applied.
