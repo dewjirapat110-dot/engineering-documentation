@@ -16,4 +16,10 @@ Using ideal duty and an 85% input-current estimate at 4.2 V, the effective minim
 | KEMET SBC8-101-242, 100 µH | Candidate for the next model. Verify inductance under DC bias, tolerance and temperature before selecting it. |
 | Final part | TBD after ripple, saturation, and thermal validation. |
 
+| Candidate | Inductance | Tolerance | Rated Current(@20C) | DCR |
+| --- | --- |
+|KEMET SBC8-820-262 | 82 uH | $\pm 10\%$ | 2.6A | 0.07 \ohm |
+
+
+
 Compare the saturation rating at the manufacturer's specified inductance drop against peak current, including fault-limit overshoot. Compare thermal current rating against RMS current at ambient, and estimate winding loss from $I_{L,\mathrm{rms}}^2R_\mathrm{DCR}$ using hot resistance. Check core loss at the switching frequency and ripple amplitude separately.
