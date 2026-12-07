@@ -17,7 +17,7 @@ Using ideal duty and an 85% input-current estimate at 4.2 V, the effective minim
 | Final part | TBD after ripple, saturation, and thermal validation. |
 
 | Candidate | Inductance | Tolerance | Rated Current(@20C) | DCR |
-| --- | --- |
+| --- | --- | --- | --- | --- |
 |KEMET SBC8-820-262 | 82 uH | $\pm 10\%$ | 2.6A | 0.07 \ohm |
 
 
