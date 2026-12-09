@@ -8,7 +8,7 @@ The converter combines a low-side N-channel MOSFET, an inductor, a Schottky rect
 | --- | --- | --- |
 | Requirements and analysis | Preliminary design baseline and hand calculations | [Design requirements](requirements.md) |
 | Component screening | Candidate parts and worst-case checks documented | [Inductor selection](inductor.md) |
-| Circuit simulation | Reviewed project files and numerical results pending | [LTspice simulation](simulation.md) |
+| Circuit simulation | Four open-loop simulation experiments documented | [Simulation experiments](experiments/index.md) |
 | Firmware and control | Architecture and algorithms proposed; target and gains TBD | [MCU firmware](firmware.md) |
 | Prototype validation | Assembly and bench experiments pending | [Experimental results](results.md) |
 
