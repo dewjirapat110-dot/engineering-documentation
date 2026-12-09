@@ -10,4 +10,4 @@ This is the result from the experiment-01.
 | $I_{L,max}$ | $1.12038 A$ | $1.30070 A$ |
 | $I_{L,min}$ | $0.78742 A$ | $0.97499 A$ |
 | $\Delta I_{L}$ | $332.96\ mA$ | $325.704 mA$ |
-| Inductor ripple | $34.91 \%$ | $28.620 \%$ |
+| Inductor ripple | $34.91\%$ | $28.620\%$ |
