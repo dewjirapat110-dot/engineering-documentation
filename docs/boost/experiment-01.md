@@ -1,13 +1,18 @@
 ## First Prototype
 
-#INITIAL PARAMETER#
-.param VIN=3.7
-.param LVAL=82u
-.param CIN=220u
-.param COUT=100u
-.param RLOAD=48
-.param FS=100k
-.param DUTY=0.7379
+*INITIAL PARAMETER*
+
+
+```c
+  .param VIN=3.7
+  .param LVAL=82u
+  .param CIN=220u
+  .param COUT=100u
+  .param RLOAD=48
+  .param FS=100k
+  .param DUTY=0.7379
+```
+
 
 
 ## MOSFET MODEL
