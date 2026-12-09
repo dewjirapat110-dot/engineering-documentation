@@ -68,7 +68,12 @@ nav:
           - Diode: boost/diode.md
       - LTspice simulation:
           - Overview: boost/simulation.md
-          - Experiment 01: boost/experiment-01.md
+          - Simulation experiments:
+              - Experiment index: boost/experiments/index.md
+              - EXP-01 Initial open-loop simulation: boost/experiment-01.md
+              - EXP-02 Duty-cycle optimization: boost/experiment-02.md
+              - EXP-03 Inductance optimization: boost/experiment-03.md
+              - EXP-04 Input-voltage verification: boost/experiment-04.md
       - MCU firmware: boost/firmware.md
       - Digital feedback control: boost/digital-control.md
       - Hardware implementation: boost/hardware.md
