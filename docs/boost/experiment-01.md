@@ -25,14 +25,17 @@
 + )
 
 ## COLLECTING DATA
-.meas tran VOUT_AVG AVG V(out) FROM 40m TO 50m
-.meas tran VOUT_PP PP V(out) FROM 40m TO 50m
 
-.meas tran IL_AVG AVG I(L1) FROM 40m TO 50m
-.meas tran IL_MAX MAX I(L1) FROM 40m TO 50m
-.meas tran IL_MIN MIN I(L1) FROM 40m TO 50m
-.meas tran IL_PP PP I(L1) FROM 40m TO 50m
-.meas tran IL_RIPPLE_PCT PARAM 100*IL_PP/IL_AVG
+```c
+  .meas tran VOUT_AVG AVG V(out) FROM 40m TO 50m
+  .meas tran VOUT_PP PP V(out) FROM 40m TO 50m
+  .meas tran IL_AVG AVG I(L1) FROM 40m TO 50m
+  .meas tran IL_MAX MAX I(L1) FROM 40m TO 50m
+  .meas tran IL_MIN MIN I(L1) FROM 40m TO 50m
+  .meas tran IL_PP PP I(L1) FROM 40m TO 50m
+  .meas tran IL_RIPPLE_PCT PARAM 100*IL_PP/IL_AVG
+```
+
 
 ![Circuit Schematic](images/exp-01-schematic.png)
 
