@@ -8,10 +8,11 @@
 | Rated output current and resistive load | 250 mA and 48 Ω | Derived from the baseline |
 | Switching frequency | 100 kHz (10 µs period) | Design baseline |
 | Efficiency at rated load | ≥85%, including auxiliary and MCU power | Target; validation pending |
-| DC output regulation | ±2% at rated load across the input range | TBD; preliminary acceptance target |
-| Output ripple | ≤120 mV peak-to-peak at rated load | TBD; preliminary acceptance target |
-| Input ripple | ≤100 mV peak-to-peak at converter terminals | TBD; preliminary acceptance target |
-| Inductor current ripple | ≤40% of average at rated load across the input range | TBD; preliminary sizing criterion |
+| DC output regulation | 12 V target at rated load across the input range | Formal tolerance TBD |
+| Output ripple | ≤120 mV peak-to-peak at rated load | Design target |
+| Input ripple | ≤30 mV peak-to-peak at converter terminals | Design target |
+| Inductor current ripple | ≤30% of average at rated load across the input range | Design target |
+| Operating mode at rated load | CCM | Design target |
 | Topology | Non-synchronous boost with planned MCU voltage feedback | Design baseline |
 | MCU, ADC reference, PWM resolution, and control update rate | TBD | Platform selection pending |
 | Gate-driver auxiliary supply and protection thresholds | TBD | Prototype design decisions pending |
@@ -19,3 +20,5 @@
 | Final schematic, layout, and bill of materials | TBD | Candidate screening under way |
 
 The 85% target is a first-pass sizing assumption for source current and the power-loss budget. Actual duty, efficiency, and thermal behavior depend on the component models and hardware.
+
+See the [simulation verification summary](experiments/index.md#requirement-verification) for the measured operating points and open checks.

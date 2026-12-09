@@ -2,18 +2,19 @@
 
 The inductor sets the slope of the switch current. Too little effective inductance raises ripple and peak current. Excess inductance can add winding loss or size and can reduce the frequency of the boost converter's right-half-plane zero.
 
-For a preliminary ripple fraction $r=0.40$, solve the on-time ripple equation for effective inductance:
+For the design ripple limit $r=0.30$, solve the on-time ripple equation for effective inductance:
 
 $$
 L_\mathrm{eff}\geq\frac{V_\mathrm{in}D}{f_s r I_{L,\mathrm{avg}}}.
 $$
 
-Using ideal duty and an 85% input-current estimate at 4.2 V, the effective minimum is approximately 81.2 µH. An 82 µH part at −10% tolerance provides 73.8 µH, which gives about 44.0% ripple at that corner. A 100 µH part at −10% tolerance provides 90 µH and gives about 36.1% ripple before DC-bias and temperature effects. Both screening values use ideal duty; repeat the calculation with the simulated duty and effective inductance.
+Using ideal duty and an 85% input-current estimate at 4.2 V, the effective minimum is approximately 108.3 µH. With a −10% inductance tolerance, an 82 µH part provides 73.8 µH and a 100 µH part provides 90 µH, both below that first-pass minimum. Evaluate current ripple using the simulated operating point and effective inductance under DC bias and temperature.
 
 | Candidate | Evaluation |
 | --- | --- |
 | KEMET SBC8-820-262, 82 µH | Earlier through-hole candidate. Current ratings still need review at the actual temperature and its low-tolerance inductance misses the proposed ripple criterion. |
-| KEMET SBC8-101-242, 100 µH | Candidate for the next model. Verify inductance under DC bias, tolerance and temperature before selecting it. |
+| KEMET SBC8-101-242, 100 µH | Earlier through-hole candidate. The 100 µH simulation left only 0.307 percentage points of nominal current ripple margin. |
+| 150 µH simulation candidate | Met the ripple criterion at the three tested input voltages. See [EXP-04](experiment-04.md). |
 | Final part | TBD after ripple, saturation, and thermal validation. |
 
 | Candidate | Inductance | Tolerance | Rated Current(@20C) | DCR |
