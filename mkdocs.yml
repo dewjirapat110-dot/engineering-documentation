@@ -66,7 +66,9 @@ nav:
           - Capacitors: boost/capacitors.md
           - MOSFET: boost/mosfet.md
           - Diode: boost/diode.md
-      - LTspice simulation: boost/simulation.md
+      - LTspice simulation:
+          - Overview: boost/simulation.md
+          - Experiment 01: boost/experiment-01.md
       - MCU firmware: boost/firmware.md
       - Digital feedback control: boost/digital-control.md
       - Hardware implementation: boost/hardware.md
