@@ -29,7 +29,7 @@
 .meas tran IL_PP PP I(L1) FROM 40m TO 50m
 .meas tran IL_RIPPLE_PCT PARAM 100*IL_PP/IL_AVG
 
-![Circuit Schematic]()
+![Circuit Schematic](docs/boost/images/exp-01-schematic.png)
 
 
 
