@@ -31,6 +31,8 @@ Use the [common setup](simulation.md) with 3.7 V input, 82 µH, 48 Ω and 100 kH
 2. Apply the common 40–50 ms measurement window to every case.
 3. Rank the measured mean output voltages by absolute deviation from 12 V.
 
+(graph results)[/images/experiment-02.png]
+
 ## Measurement results
 
 | Commanded duty (%) | Mean output (V) | Output ripple (Vpp) | Mean current (A) | Peak current (A) | Minimum current (A) | Current ripple (App) | Relative current ripple (%) |
