@@ -16,13 +16,17 @@
 
 
 ## MOSFET MODEL
-.model IRLZ44N_APPROX VDMOS(
-+ Vto=1.5 Kp=20
-+ Rd=15m Rs=5m Rg=2
-+ Cgs=1500p Cgdmax=1000p
-+ Cgdmin=100p Cjo=400p
-+ Is=1n Bv=55 Ibv=250u
-+ )
+
+```c
+ .model IRLZ44N_APPROX VDMOS
+   (
+  + Vto=1.5 Kp=20
+  + Rd=15m Rs=5m Rg=2
+  + Cgs=1500p Cgdmax=1000p
+  + Cgdmin=100p Cjo=400p
+  + Is=1n Bv=55 Ibv=250u
+  + )
+```
 
 ## COLLECTING DATA
 
