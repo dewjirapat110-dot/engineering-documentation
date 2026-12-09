@@ -34,6 +34,8 @@ Use the [common setup](simulation.md) with 3.7 V input, duty 0.6988888889, 48 Ω
 2. Use the 82 µH case as the reference and scale its measured current ripple by $82/L$ with $L$ expressed in µH.
 3. Compare the predicted and simulated ripple and assess the margin below 30%.
 
+![graph results](images/exp-03-graph.png)
+
 ## Measurement results
 
 | Inductance (µH) | Mean output (V) | Output ripple (Vpp) | Mean current (A) | Peak current (A) | Minimum current (A) | Current ripple (App) | Relative current ripple (%) |
