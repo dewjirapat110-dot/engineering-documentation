@@ -36,6 +36,8 @@ The duty law adds an empirical offset of 0.722222 percentage points to the ideal
 2. Measure output voltage and inductor current over 40–50 ms.
 3. Compare the results with the ripple limits and estimate the effect of reducing effective inductance by 10%.
 
+![graph results](images/exp-04-graph.png)
+
 ## Measurement results
 
 | Input voltage (V) | Mean output (V) | Output ripple (Vpp) | Mean current (A) | Peak current (A) | Minimum current (A) | Current ripple (App) | Relative current ripple (%) |
