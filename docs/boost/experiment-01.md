@@ -41,6 +41,8 @@ Suggested filename: exp-01-schematic.png -->
 2. Use the [common measurement directives](simulation.md#transient-and-measurements) over 40–50 ms to record output voltage and inductor current.
 3. Calculate voltage gain, deviation from 12 V and approximate power using the simulated averages.
 
+![graph results](images/exp-01-circuit.png)
+
 ## Measurement results
 
 | Quantity | LTspice measurement |
