@@ -1,6 +1,6 @@
 # LTspice simulation
 
-Four open-loop power-stage experiments are documented in the [experiment log](experiments/index.md). The simulations use a 48 Ω resistive load and a 12 V target. The reviewed LTspice project files, transients and detailed loss measurements remain pending.
+Six open-loop power-stage experiments are documented in the [experiment log](experiments/index.md). The simulations use a 48 Ω resistive load and a 12 V target. The latest experiments cover ±10% inductance variation and finite source resistance. Reviewed LTspice project files, transient response checks and detailed loss measurements remain pending.
 
 ## Common configuration
 
@@ -8,7 +8,7 @@ Four open-loop power-stage experiments are documented in the [experiment log](ex
 | --- | --- |
 | Simulator and topology | LTspice, asynchronous DC-DC boost |
 | Control | Open-loop PWM at 100 kHz |
-| Source | Ideal DC source set to `{VIN}` |
+| Source | Ideal DC source set to `{VIN}` for EXP-01 to EXP-05. EXP-06A adds a series source resistance to the upstream `{VBAT}` source. |
 | Inductor | Initial 82 µH, revised candidate 150 µH, assumed DCR 70 mΩ |
 | Input capacitor bank | 2 × 220 µF in parallel (440 µF effective) |
 | Output capacitor bank | 2 × 100 µF in parallel (200 µF effective) |
@@ -46,7 +46,7 @@ $$
 r_L=\frac{\Delta I_L}{I_{L,\mathrm{avg}}}\times 100\%.
 $$
 
-The power estimates use the DC input voltage, mean input current (approximated by mean inductor current), and mean output voltage at the resistive load. Squaring the mean output neglects ripple variance. The efficiency estimate excludes unmodeled gate-driver and controller consumption.
+For the ideal-source experiments, the power estimates use the DC input voltage, mean input current (approximated by mean inductor current), and mean output voltage at the resistive load. Squaring the mean output neglects ripple variance. The efficiency estimate excludes unmodeled gate-driver and controller consumption.
 
 $$
 P_\mathrm{in}\approx V_\mathrm{in}I_{L,\mathrm{avg}},\qquad
@@ -58,13 +58,15 @@ $$
 e_v=\frac{V_{o,\mathrm{avg}}-V_{o,\mathrm{target}}}{V_{o,\mathrm{target}}}\times100\%.
 $$
 
+For EXP-06A, the [efficiency estimate](experiment-06a.md#preliminary-efficiency-analysis) uses mean upstream source power and reports battery-to-load efficiency separately from the converter-only estimate. The modeled source resistor dissipates part of the upstream power.
+
 ## Model limitations
 
 - The MOSFET is approximate. The simulated MBRS360 is a substitute for the originally selected MBR360. Manufacturer model validation remains pending.
 - The inductance sweep holds the assumed 70 mΩ DCR constant. Inductor saturation and core loss are not fully modeled.
 - Capacitor impedance is used as an ESR approximation. The model omits capacitor ESL and PCB parasitic inductance.
-- The ideal source omits source and wiring impedance. Realistic input voltage ripple remains unverified.
+- EXP-06A measures input ripple with assumed source resistances. Battery impedance, wiring parasitics and rated-power input ripple remain pending.
 - Gate-driver and MCU power are not fully represented. The numerical results are simulations, and bench measurements remain pending.
 - The input check covers three discrete points at a static 48 Ω load. Load transients, startup behavior and light-load operation remain pending.
 
-For future runs, use a realistic source and measure `PP V(vin)` at the converter terminals. Check switch-node peak voltage and repeat with a smaller maximum timestep to assess numerical convergence. For direct efficiency verification, average instantaneous load power and total source power over the same settled window. When using a series source impedance, measure source power at the upstream source terminals and include the auxiliary supply inputs.
+For future runs, keep measuring `PP V(vin)` at the converter terminals and use representative source and wiring impedance at rated output power. Check switch-node peak voltage and repeat with a smaller maximum timestep to assess numerical convergence. For direct efficiency verification, average instantaneous load power and total source power over the same settled window. When using a series source impedance, measure source power at the upstream source terminals and include the auxiliary supply inputs.
