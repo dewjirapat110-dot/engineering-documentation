@@ -2,7 +2,7 @@
 
 | Parameter | Value | Status |
 | --- | --- | --- |
-| Input voltage | 3.0 / 3.7 / 4.2 V, min / nominal / max | Design baseline |
+| Input voltage | 3.0 / 3.7 / 4.2 V, min / nominal / max | Design baseline. Minimum terminal voltage with finite source resistance is TBD. |
 | Output voltage | 12 V DC | Design baseline |
 | Rated output power | 3 W | Design baseline |
 | Rated output current and resistive load | 250 mA and 48 Ω | Derived from the baseline |
@@ -20,5 +20,7 @@
 | Final schematic, layout, and bill of materials | TBD | Candidate screening under way |
 
 The 85% target is a first-pass sizing assumption for source current and the power-loss budget. Actual duty, efficiency, and thermal behavior depend on the component models and hardware.
+
+[EXP-05](experiment-05.md) met the modeled current ripple, output ripple and CCM criteria across the ±10% inductance sweep at fixed DCR. [EXP-06A](experiment-06a.md) met the ripple criteria at its attained output power of 2.588–2.947 W. With 3.0 V upstream, the converter terminal voltage averaged 2.800–2.947 V. The supported minimum converter terminal voltage and the undervoltage protection threshold still need to be defined.
 
 See the [simulation verification summary](experiments/index.md#requirement-verification) for the measured operating points and open checks.
