@@ -14,8 +14,8 @@
 | Inductor current ripple | ≤30% of average at rated load across the input range | Design target |
 | Operating mode at rated load | CCM | Design target |
 | Topology | Non-synchronous boost with planned MCU voltage feedback | Design baseline |
-| MCU, ADC reference, PWM resolution, and control update rate | TBD | Platform selection pending |
-| Gate-driver auxiliary supply and protection thresholds | TBD | Prototype design decisions pending |
+| MCU, ADC reference, PWM resolution, and control update rate | STM32 NUCLEO candidate platform, exact model and timing TBD | Platform selection pending |
+| Gate-driver auxiliary supply and protection thresholds | Regulated 5 V bench rail proposed. Integrated supply and thresholds TBD | Verification pending |
 | Ambient range and transient response limits | TBD | Acceptance criteria pending |
 | Final schematic, layout, and bill of materials | TBD | Candidate screening under way |
 
@@ -23,4 +23,4 @@ The 85% target is a first-pass sizing assumption for source current and the powe
 
 [EXP-05](experiment-05.md) met the modeled current ripple, output ripple and CCM criteria across the ±10% inductance sweep at fixed DCR. [EXP-06A](experiment-06a.md) met the ripple criteria at its attained output power of 2.588–2.947 W. With 3.0 V upstream, the converter terminal voltage averaged 2.800–2.947 V. The supported minimum converter terminal voltage and the undervoltage protection threshold still need to be defined.
 
-See the [simulation verification summary](experiments/index.md#requirement-verification) for the measured operating points and open checks.
+See the [preliminary design](prototype-v1.md) for implementation decisions. The [verification matrix](experiments/index.md#requirement-verification) records the measured operating points and open checks.

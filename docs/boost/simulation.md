@@ -1,6 +1,6 @@
 # LTspice simulation
 
-Six open-loop power-stage experiments are documented in the [experiment log](experiments/index.md). The simulations use a 48 Ω resistive load and a 12 V target. The latest experiments cover ±10% inductance variation and finite source resistance. Reviewed LTspice project files, transient response checks and detailed loss measurements remain pending.
+The [experiment log](experiments/index.md) documents open-loop tests through EXP-06D. The table summarizes the historical baseline. Each experiment records overrides to source, capacitance, ESR, duty and load. Reviewed LTspice project files, startup and transient checks, and system efficiency verification remain pending.
 
 ## Common configuration
 
@@ -8,9 +8,9 @@ Six open-loop power-stage experiments are documented in the [experiment log](exp
 | --- | --- |
 | Simulator and topology | LTspice, asynchronous DC-DC boost |
 | Control | Open-loop PWM at 100 kHz |
-| Source | Ideal DC source set to `{VIN}` for EXP-01 to EXP-05. EXP-06A adds a series source resistance to the upstream `{VBAT}` source. |
+| Source | Ideal DC source set to `{VIN}` for EXP-01 to EXP-05. EXP-06A through EXP-06D add a series source resistance to the upstream `{VBAT}` source. |
 | Inductor | Initial 82 µH, revised candidate 150 µH, assumed DCR 70 mΩ |
-| Input capacitor bank | 2 × 220 µF in parallel (440 µF effective) |
+| Input capacitor bank | 2 × 220 µF in parallel (440 µF nominal in the baseline) |
 | Output capacitor bank | 2 × 100 µF in parallel (200 µF effective) |
 | Capacitor ESR | 130 mΩ per capacitor, approximately 65 mΩ per bank |
 | MOSFET | `IRLZ44N_APPROX` VDMOS |
@@ -67,6 +67,6 @@ For EXP-06A, the [efficiency estimate](experiment-06a.md#preliminary-efficiency-
 - Capacitor impedance is used as an ESR approximation. The model omits capacitor ESL and PCB parasitic inductance.
 - EXP-06A measures input ripple with assumed source resistances. Battery impedance, wiring parasitics and rated-power input ripple remain pending.
 - Gate-driver and MCU power are not fully represented. The numerical results are simulations, and bench measurements remain pending.
-- The input check covers three discrete points at a static 48 Ω load. Load transients, startup behavior and light-load operation remain pending.
+- Input-range checks cover three discrete points at a static 48 Ω load. EXP-06D varies static load at 3.7 V. Load transients, startup and operation beyond the tested load range remain pending.
 
 For future runs, keep measuring `PP V(vin)` at the converter terminals and use representative source and wiring impedance at rated output power. Check switch-node peak voltage and repeat with a smaller maximum timestep to assess numerical convergence. For direct efficiency verification, average instantaneous load power and total source power over the same settled window. When using a series source impedance, measure source power at the upstream source terminals and include the auxiliary supply inputs.

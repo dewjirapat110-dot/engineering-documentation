@@ -1,30 +1,28 @@
 # EXP-06B — Input capacitance sweep
 
-**Status: Planned**
+**Status:** Completed simulation · December 11, 2026
 
-## Objective
+## Configuration
 
-Sweep input capacitance to see how much it reduces converter terminal voltage ripple at the worst input-ripple point measured in [EXP-06A](experiment-06a.md#corrected-simulation-results).
+The sweep uses the highest input-ripple source condition from [EXP-06A](experiment-06a.md): 4.2 V upstream, 200 mΩ series source resistance, 150 µH inductance, 100 kHz PWM, 48 Ω load and 65.7222% duty. Two identical capacitors are in parallel, each with 130 mΩ ESR. Measurements cover 40–50 ms.
 
-## Planned simulation
+## Results
 
-| Parameter | Setting |
-| --- | --- |
-| Upstream battery voltage | 4.2 V |
-| Series source resistance | 200 mΩ |
-| Inductance | 150 µH |
-| Input capacitor arrangement | Two identical parallel capacitors |
-| Input capacitor ESR | 130 mΩ per capacitor, held constant |
-| Other settings | Same as EXP-06A |
+| Total Cin (µF) | Vin ripple (mVpp) | Vout average (V) |
+|---:|---:|---:|
+| 20 | 11.0445 | 11.577840 |
+| 44 | 9.0418 | 11.577861 |
+| 94 | 8.7576 | 11.577892 |
+| 200 | 8.6961 | 11.577869 |
+| 300 | 8.6889 | 11.577872 |
+| 440 | 8.6837 | 11.577854 |
+| 660 | 8.6832 | 11.577859 |
+| 940 | 8.6699 | 11.577881 |
 
-Set both input capacitor values to `{CIN}`. Each step changes the capacitance per branch. The bank capacitance is $2C_\mathrm{IN}$ and the equivalent ESR remains 65 mΩ.
+<!-- LTspice screenshot placeholder: EXP-06B input ripple across the capacitance sweep. -->
 
-~~~spice
-.step param CIN list 10u 22u 47u 100u 150u 220u 330u 470u
-~~~
+## Design decision
 
-Record terminal voltage ripple, source current ripple and RMS current in each input capacitor over 40–50 ms. Compare the 220 µF per-capacitor case with EXP-06A and assess how quickly the change in terminal ripple tapers off.
+Ripple improvement tapers around 94 µF. Reducing the bank from 440 µF to 94 µF reduces nominal capacitance by 78.64% and raises input ripple by 0.85%. Average input and output voltages are effectively unchanged over the sweep. The ripple floor is consistent with the combined source and capacitor ESR impedance.
 
-## Hypothesis
-
-Increasing capacitance lowers the capacitive reactance $1/(\omega C)$ at a given switching harmonic. The benefit should diminish once the bank's 65 mΩ ESR dominates its impedance and the parallel combination with the source resistance approaches a floor. ESR, ESL and wiring parasitics are the subject of EXP-06C. See the [remaining roadmap](experiments/index.md#remaining-experiments).
+Use 2 × 47 µF for the [preliminary design](prototype-v1.md). Rated-power verification with real components remains pending. See [EXP-06C](experiment-06c.md) for ESR sensitivity.

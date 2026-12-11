@@ -198,4 +198,4 @@ Estimated battery-to-load efficiency spans 86.40–94.09% at 2.588–2.947 W out
 
 ## Next experiment
 
-[EXP-06B](experiment-06b.md) will sweep input capacitance at 4.2 V and 200 mΩ, the point with the highest measured input ripple in this run.
+[EXP-06B](experiment-06b.md) records the input capacitance sweep at 4.2 V and 200 mΩ, the point with the highest measured input ripple in this run.

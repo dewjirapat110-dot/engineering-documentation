@@ -30,9 +30,11 @@ $$
 
 Check the ESR term $\Delta I_L\,\mathrm{ESR}$ and the ESL term $L_\mathrm{ESL}\,di_C/dt$ as well. Source and cable impedance determine how much ripple actually enters the capacitor.
 
+The [capacitance sweep](experiment-06b.md) supports a preliminary 2 × 47 µF bank. Apply the [provisional ESR screening criterion](experiment-06c.md#design-decision) alongside availability, cost, voltage rating, effective capacitance, ripple-current rating and temperature characteristics.
+
 | Position | Through-hole candidate | Remaining checks |
 | --- | --- | --- |
-| Input | Two Panasonic EEU-FR1A221, 220 µF / 10 V each | Source impedance, current sharing, ESR and local ceramic bypass |
+| Input | Manufacturer part number TBD for 2 × 47 µF | Source impedance, current sharing, ESR and local ceramic bypass |
 | Output | Two Panasonic EEU-FR1E101, 100 µF / 25 V each | ESR/impedance, ripple rating, effective capacitance, load-step droop and overshoot |
 
 Final capacitors and bypass values are TBD. The [Panasonic FR series datasheet](https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf) specifies the conditions for its impedance and ripple-current ratings.

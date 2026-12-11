@@ -59,6 +59,7 @@ nav:
   - DC-DC Boost Converter:
       - Project overview: boost/index.md
       - Design requirements: boost/requirements.md
+      - Preliminary Prototype V1 design: boost/prototype-v1.md
       - Operating principles: boost/operating-principles.md
       - Mathematical derivations: boost/derivations.md
       - Component selection:
@@ -76,7 +77,9 @@ nav:
               - EXP-04 Input-voltage verification: boost/experiment-04.md
               - EXP-05 Inductance tolerance: boost/experiment-05.md
               - EXP-06A Input source resistance: boost/experiment-06a.md
-              - EXP-06B Input capacitance sweep (planned): boost/experiment-06b.md
+              - EXP-06B Input capacitance sweep: boost/experiment-06b.md
+              - EXP-06C Input capacitor ESR sensitivity: boost/experiment-06c.md
+              - EXP-06D Load sweep: boost/experiment-06d.md
       - MCU firmware: boost/firmware.md
       - Digital feedback control: boost/digital-control.md
       - Hardware implementation: boost/hardware.md
