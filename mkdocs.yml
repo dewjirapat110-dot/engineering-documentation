@@ -80,6 +80,12 @@ nav:
               - EXP-06B Input capacitance sweep: boost/experiment-06b.md
               - EXP-06C Input capacitor ESR sensitivity: boost/experiment-06c.md
               - EXP-06D Load sweep: boost/experiment-06d.md
+              - EXP-07 Rated operating point verification:
+                  - Consolidated analysis: boost/experiment-07.md
+                  - EXP-07A Minimum battery voltage: boost/experiment-07a.md
+                  - EXP-07B Nominal battery voltage: boost/experiment-07b.md
+                  - EXP-07C Maximum battery voltage: boost/experiment-07c.md
+                  - LTspice configuration: boost/experiment-07-setup.md
       - MCU firmware: boost/firmware.md
       - Digital feedback control: boost/digital-control.md
       - Hardware implementation: boost/hardware.md

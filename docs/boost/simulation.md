@@ -1,6 +1,6 @@
 # LTspice simulation
 
-The [experiment log](experiments/index.md) documents open-loop tests through EXP-06D. The table summarizes the historical baseline. Each experiment records overrides to source, capacitance, ESR, duty and load. Reviewed LTspice project files, startup and transient checks, and system efficiency verification remain pending.
+The [experiment log](experiments/index.md) documents open-loop tests through EXP-07C. See the [EXP-07 setup](experiment-07-setup.md) for the rated-point baseline and integrated power measurements. The table below summarizes the earlier baseline. Each experiment records overrides to source, capacitance, ESR, duty and load. Reviewed LTspice project files, startup and transient checks, and system efficiency verification remain pending.
 
 ## Common configuration
 
@@ -8,7 +8,7 @@ The [experiment log](experiments/index.md) documents open-loop tests through EXP
 | --- | --- |
 | Simulator and topology | LTspice, asynchronous DC-DC boost |
 | Control | Open-loop PWM at 100 kHz |
-| Source | Ideal DC source set to `{VIN}` for EXP-01 to EXP-05. EXP-06A through EXP-06D add a series source resistance to the upstream `{VBAT}` source. |
+| Source | Ideal DC source set to `{VIN}` for EXP-01 to EXP-05. EXP-06A through EXP-07C add a series source resistance to the upstream `{VBAT}` source. |
 | Inductor | Initial 82 µH, revised candidate 150 µH, assumed DCR 70 mΩ |
 | Input capacitor bank | 2 × 220 µF in parallel (440 µF nominal in the baseline) |
 | Output capacitor bank | 2 × 100 µF in parallel (200 µF effective) |
@@ -20,7 +20,7 @@ The [experiment log](experiments/index.md) documents open-loop tests through EXP
 
 ## Transient and measurements
 
-The PWM source receives the commanded duty ratio `DUTY`, with `FS=100k`. Each experiment supplies its own sweep settings. The output node is `out`, and the inductor reference is `L1`.
+The PWM source receives the commanded duty ratio `DUTY`, with `FS=100k`. Each experiment supplies its own sweep settings. The early output node is `out`, and the inductor reference is `L1`. EXP-06D and EXP-07 use `vout`.
 
 ```spice
 .tran 0 50m 0 20n
@@ -65,7 +65,7 @@ For EXP-06A, the [efficiency estimate](experiment-06a.md#preliminary-efficiency-
 - The MOSFET is approximate. The simulated MBRS360 is a substitute for the originally selected MBR360. Manufacturer model validation remains pending.
 - The inductance sweep holds the assumed 70 mΩ DCR constant. Inductor saturation and core loss are not fully modeled.
 - Capacitor impedance is used as an ESR approximation. The model omits capacitor ESL and PCB parasitic inductance.
-- EXP-06A measures input ripple with assumed source resistances. Battery impedance, wiring parasitics and rated-power input ripple remain pending.
+- EXP-06A measures input ripple with assumed source resistances. EXP-07 checked rated-point ripple with 200 mΩ. Battery and wiring impedance characterization remains pending.
 - Gate-driver and MCU power are not fully represented. The numerical results are simulations, and bench measurements remain pending.
 - Input-range checks cover three discrete points at a static 48 Ω load. EXP-06D varies static load at 3.7 V. Load transients, startup and operation beyond the tested load range remain pending.
 

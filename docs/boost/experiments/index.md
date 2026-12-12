@@ -15,40 +15,42 @@ The initial 82 µH model established boost operation. A duty sweep brought the o
 | [EXP-06B](../experiment-06b.md) | Input capacitance sweep | Completed. Supports the preliminary input bank. |
 | [EXP-06C](../experiment-06c.md) | Input capacitor ESR sensitivity | Completed. All tested ESR values met the input ripple limit at the tested point. |
 | [EXP-06D](../experiment-06d.md) | Fixed-duty load sweep | Completed. Output droop across load supports adding feedback. |
+| [EXP-07](../experiment-07.md) | Rated operating point verification | Approximately 3 W at all three battery voltages. Minimum-battery efficiency failed at 200 mΩ. |
+| [EXP-07A](../experiment-07a.md) | Minimum battery voltage | 2.997802 W and 84.618281% battery-to-load efficiency. Duty mapping unconfirmed. |
+| [EXP-07B](../experiment-07b.md) | Nominal battery voltage | 2.989088 W and 89.345784% battery-to-load efficiency. Duty mapping unconfirmed. |
+| [EXP-07C](../experiment-07c.md) | Maximum battery voltage | 2.995972 W and 91.231138% battery-to-load efficiency. Log confirms 67% duty. |
 
 ## Roadmap
 
-The project is moving from exploratory simulation to implementation. See the [preliminary Prototype V1 design](../prototype-v1.md). Run further sweeps when they address a specific requirement or engineering risk.
-
-1. **Rated operating point verification.** Determine duty cycles for approximately 12 V across 48 Ω at upstream battery voltages of 3.0, 3.7 and 4.2 V. Verify ripple, CCM, peak current and total efficiency. Define the supported minimum converter terminal voltage. Retain the 3 W target unless a change is explicitly approved.
-2. **Real component verification.** Select manufacturer part numbers and check datasheets for effective inductance under DC bias, saturation current, DCR, ESR, voltage and ripple-current ratings, and thermal limits. Substitute manufacturer models where suitable. Develop the preliminary schematic and BOM.
-3. **Startup, protection and electrical stress verification.** Check gate drive, MOSFET voltage stress, startup current and output overshoot. Define overcurrent, overvoltage and undervoltage protection. Account for direct diode conduction with PWM disabled. Establish basic protection and current-limited bring-up before enabling switching. Connect a lithium-ion battery only after the relevant startup and protection checks pass.
-
-### Prototype milestones
-
-1. **V1.0** — Open-loop bench power stage.
-2. **V1.1** — STM32 PWM, ADC sensing and closed-loop voltage regulation.
-3. **V1.2** — Integrated protection and auxiliary power.
-4. **Hardware validation** — Verify the assembled converter against the design requirements.
+1. **Mathematical modeling.** Completed at preliminary design level.
+2. **Preliminary component sizing.** Completed.
+3. **Exploratory open-loop simulation.** Completed at current scope.
+4. **Rated operating point verification.** Completed for the selected simulation points. Efficiency at 3.0 V with 200 mΩ remains unresolved.
+5. **Actual component selection and manufacturer model verification.** Next phase. [Component selection preparation](../prototype-v1.md#component-selection-preparation)
+6. **Detailed schematic and BOM.** Pending.
+7. **Startup, protection, electrical stress and tolerance verification.** Pending.
+8. **Prototype V1.0 open-loop bench testing.** Pending.
+9. **Prototype V1.1 STM32 PWM, ADC and closed-loop regulation.** Pending.
+10. **Prototype V1.2 integrated protection and auxiliary power.** Pending.
+11. **Hardware validation.** Pending.
 
 ## Requirement verification
 
-These results summarize the [design requirements](../requirements.md) across the simulation sequence. EXP-05 uses an ideal source and a 48 Ω load near its nominal power. The same resistor absorbs 2.588–2.947 W in EXP-06A because the mean output voltage falls below 12 V.
+The [design requirements](../requirements.md) define the targets. The latest evidence covers the three selected 48 Ω operating points with 200 mΩ assumed source resistance. See [EXP-07](../experiment-07.md) for the operating-point table and boundaries.
 
 | Check | Result or remaining work | Status |
 | --- | --- | --- |
-| DC output and rated power | EXP-04 achieved 11.959264–12.001643 V with an ideal source. EXP-06A reached a minimum of 11.145759 V and all cases delivered less than 3 W. Formal voltage tolerance is TBD. EXP-06D reached 11.452872 V and 2.732685 W at 48 Ω. | Rated verification pending |
-| Output voltage ripple | Worst case 96.893 mVpp in EXP-04, 97.078 mVpp in EXP-05 and 94.906 mVpp in EXP-06A, against 120 mVpp. EXP-06D measured 80.153 mVpp at 48 Ω and exceeded 120 mVpp at 24 Ω and below. | Rated verification pending |
-| Input voltage ripple | EXP-06A reached 8.684 mVpp at the converter terminals, below 30 mVpp at the attained load power. EXP-06B and EXP-06C peaked at 11.0445 and 11.84034 mVpp respectively. | Rated verification pending |
-| Inductor current ripple, 82 µH baseline | 36.202875% at the selected EXP-02 point, above 30%. | Fail |
-| Inductor current ripple, 150 µH candidate | Worst case 24.285538% nominal in EXP-04, 26.980432% with ±10% inductance in EXP-05 and 24.309781% with source resistance in EXP-06A. | Pass at tested conditions |
-| CCM operation | All EXP-04, EXP-05 and EXP-06A cases had positive minimum current. The lowest minima in EXP-05 and EXP-06A were 0.650898 A and 0.637617 A. All seven EXP-06D cases also remained in CCM. | Rated verification pending |
-| Peak inductor current | Highest in EXP-04 was 1.145079 A at 3.0 V. EXP-05 reached 1.153213 A at 135 µH and 3.0 V. Physical saturation and current-limit margins remain open. | Preliminary |
-| Efficiency | EXP-04 estimated 92.70–94.95% for the ideal-source power stage. EXP-06A estimated 86.40–94.09% battery to load at reduced power. EXP-06D measured 89.9920% at 48 Ω with source loss included and auxiliary power excluded. The ≥85% rated system target includes auxiliary consumption. | Preliminary |
-| Inductance tolerance | EXP-04 predicted 26.984% worst-case relative ripple at −10%. EXP-05 confirmed the modeled inductance corner at fixed DCR. | Pass at tested conditions |
-| Combined component tolerances | Variation in DCR, bias, temperature, capacitance and parasitics is still open. | Pending |
-| Minimum input terminal voltage | With 3.0 V upstream, EXP-06A measured means below 3.0 V at the converter. Define the supported terminal minimum and undervoltage protection threshold. | Pending |
-| Rated-power verification | Repeat ripple and efficiency checks with source impedance while delivering 12 V and 3 W. | Pending |
-| Official component model verification | Validate manufacturer models for selected physical parts. | Pending |
-| Startup, protection and electrical stress | Verify gate drive, switch stress, startup current, overshoot and protection behavior before battery operation. | Pending |
-| Hardware validation | Prototype and bench measurements are pending. | Pending |
+| DC output voltage, target 12 V | 11.978127–11.995561 V. All three are within the provisional ±1% evaluation band. Formal tolerance is TBD. | Pass against provisional criterion in simulation |
+| Rated output power, target 3 W | 2.989088–2.997802 W into 48 Ω. Approximately rated output demonstrated at the three tested voltages. Earlier EXP-06D reached 2.732685 W at 48 Ω. | Demonstrated in simulation |
+| Output voltage ripple ≤120 mVpp | Maximum 102.524757 mVpp at 3.0 V. EXP-06D's exploratory cases at 24 Ω and below exceed the limit. | Pass at selected rated points |
+| Input voltage ripple ≤30 mVpp | Maximum 8.893967 mVpp at 4.2 V. | Pass at selected rated points |
+| Inductor current ripple ≤30%, initial 82 µH baseline | 36.202875% at the selected EXP-02 point. | Fail for initial baseline |
+| Inductor current ripple ≤30%, 150 µH candidate | Maximum 22.904174% at 4.2 V in EXP-07. EXP-05 reached 26.980432% across its ideal-source ±10% inductance sweep at fixed DCR. | Pass at tested conditions |
+| CCM at rated load | Minimum currents of 1.111655, 0.821750 and 0.692256 A at 3.0, 3.7 and 4.2 V. | Pass at selected rated points |
+| Peak and RMS inductor current | Maximum 1.249998 A peak and 1.181588 A RMS at 3.0 V. Physical saturation, thermal and protection margins remain open. | Preliminary |
+| Battery-to-load efficiency | 84.618281% at 3.0 V and 200 mΩ. 89.345784% at 3.7 V and 91.231138% at 4.2 V. | Fail at 3.0 V. Preliminary pass at 3.7 and 4.2 V. |
+| Full system efficiency ≥85%, including auxiliaries | Measure MCU, gate driver and supply losses in the complete system. Resolve the 3.0 V deficiency. | Pending |
+| Minimum input terminal voltage | Observed 2.759993 V at 3.0 V upstream. Define the supported terminal minimum and undervoltage threshold. | Pending |
+| Manufacturer model and combined tolerance verification | Verify parts and model interactions across capacitance, ESR, inductance, bias, DCR, temperature and parasitics. | Pending |
+| Startup, overload, electrical stress and protection | Verify drive, startup current and overshoot, switch-node peaks, overload, protection thresholds and direct diode conduction with PWM disabled. | Pending |
+| Closed-loop regulation and hardware validation | Implement the loop and validate on the bench, including line and load response and all pending requirements. | Pending |
