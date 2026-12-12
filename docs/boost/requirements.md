@@ -2,13 +2,13 @@
 
 | Parameter | Value | Status |
 | --- | --- | --- |
-| Input voltage | 3.0 / 3.7 / 4.2 V, min / nominal / max | Design baseline. Minimum terminal voltage with finite source resistance is TBD. |
+| Input voltage | 3.0 / 3.7 / 4.2 V, min / nominal / max | Design baseline. EXP-07 observed 2.759993 V at the converter with 3.0 V upstream and 200 mΩ. Supported terminal minimum is TBD. |
 | Output voltage | 12 V DC | Design baseline |
 | Rated output power | 3 W | Design baseline |
 | Rated output current and resistive load | 250 mA and 48 Ω | Derived from the baseline |
 | Switching frequency | 100 kHz (10 µs period) | Design baseline |
-| Efficiency at rated load | ≥85%, including auxiliary and MCU power | Target; validation pending |
-| DC output regulation | 12 V target at rated load across the input range | Formal tolerance TBD |
+| Efficiency at rated load | ≥85%, including auxiliary and MCU power | EXP-07A fails at 3.0 V and 200 mΩ before auxiliary draw. Full system validation is pending. |
+| DC output regulation | 12 V target at rated load across the input range | Formal tolerance TBD. EXP-07 evaluates against a provisional ±1% band. |
 | Output ripple | ≤120 mV peak-to-peak at rated load | Design target |
 | Input ripple | ≤30 mV peak-to-peak at converter terminals | Design target |
 | Inductor current ripple | ≤30% of average at rated load across the input range | Design target |
@@ -22,5 +22,7 @@
 The 85% target is a first-pass sizing assumption for source current and the power-loss budget. Actual duty, efficiency, and thermal behavior depend on the component models and hardware.
 
 [EXP-05](experiment-05.md) met the modeled current ripple, output ripple and CCM criteria across the ±10% inductance sweep at fixed DCR. [EXP-06A](experiment-06a.md) met the ripple criteria at its attained output power of 2.588–2.947 W. With 3.0 V upstream, the converter terminal voltage averaged 2.800–2.947 V. The supported minimum converter terminal voltage and the undervoltage protection threshold still need to be defined.
+
+[EXP-07](experiment-07.md) delivered approximately 3 W into 48 Ω at each modeled battery voltage. The selected cases met the modeled input, output and inductor ripple limits and remained in CCM. EXP-07B and EXP-07C passed a preliminary battery-to-load efficiency check with auxiliary loads excluded.
 
 See the [preliminary design](prototype-v1.md) for implementation decisions. The [verification matrix](experiments/index.md#requirement-verification) records the measured operating points and open checks.

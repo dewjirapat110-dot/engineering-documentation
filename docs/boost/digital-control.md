@@ -1,6 +1,6 @@
 # Digital feedback control
 
-[EXP-06D](experiment-06d.md) shows output voltage droop as load increases at fixed duty. Prototype V1.1 implements PWM and ADC-based feedback on the candidate STM32 NUCLEO platform. The exact board is TBD. See [gate-drive architecture](hardware.md#gate-drive-architecture) for the power-stage interface.
+[EXP-06D](experiment-06d.md) shows output voltage droop as load increases at fixed duty. [EXP-07](experiment-07.md) demonstrates near-rated output with duty adjusted at each tested battery voltage. Prototype V1.1 will implement PWM and ADC-based feedback on the candidate STM32 NUCLEO platform. The exact board is TBD. See [gate-drive architecture](hardware.md#gate-drive-architecture) for the power-stage interface.
 
 The voltage loop compares the ADC-derived output voltage with a ramped reference and updates PWM duty. A 39 kΩ top resistor and 10 kΩ bottom resistor would produce about 2.45 V at the ADC for a 12 V output. The divider is a candidate for a 3.3 V ADC. Check input range during overshoot, acquisition time, tolerance, and filtering against the chosen MCU.
 

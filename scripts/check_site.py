@@ -10,6 +10,8 @@ PROJECT_PAGES = (
     "capacitors", "mosfet", "diode", "simulation", "firmware",
     "digital-control", "hardware", "results", "experiments",
     "experiment-01", "experiment-02", "experiment-03", "experiment-04",
+    "experiment-06b", "experiment-06c", "experiment-06d", "experiment-07",
+    "experiment-07a", "experiment-07b", "experiment-07c", "experiment-07-setup",
 )
 
 
@@ -35,7 +37,8 @@ def main():
     derivations = page("boost/derivations")
     require('class="arithmatex"' in derivations, "Math markup missing")
     require("mathjax@3.2.2/es5/tex-chtml.js" in derivations, "MathJax script missing")
-    for slug in ("experiment-01", "experiment-02", "experiment-03", "experiment-04"):
+    for slug in ("experiment-01", "experiment-02", "experiment-03", "experiment-04",
+                 "experiment-06b", "experiment-06c", "experiment-06d", "experiment-07"):
         require('class="arithmatex"' in page(f"boost/{slug}"), f"Missing math markup for {slug}")
     require('class="highlight"' in page("boost/firmware"), "Code highlighting missing")
 
