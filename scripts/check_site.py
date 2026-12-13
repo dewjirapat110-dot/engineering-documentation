@@ -6,6 +6,8 @@ from pathlib import Path
 
 SITE = Path(__file__).resolve().parents[1] / "site"
 PROJECT_PAGES = (
+    "experiment-08", "experiment-08-setup", "experiment-08a",
+    "experiment-08b", "experiment-08c", "experiment-08d",
     "requirements", "operating-principles", "derivations", "inductor",
     "capacitors", "mosfet", "diode", "simulation", "firmware",
     "digital-control", "hardware", "results", "experiments",

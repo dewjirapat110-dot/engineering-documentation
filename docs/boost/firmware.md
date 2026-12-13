@@ -1,5 +1,7 @@
 # MCU firmware
 
+The [Prototype V1](prototype-v1.md) candidate is NUCLEO-F446RE. Measure board input power separately to evaluate the 4.74 mW remaining at 3.0 V.
+
 The firmware generates timer-based PWM and reads the output through the ADC. ADC triggering should occur at a repeatable phase of the PWM cycle, away from switching edges. The PWM compare value should latch at the timer update boundary to avoid altering a pulse mid-cycle.
 
 | Interface | Design plan |

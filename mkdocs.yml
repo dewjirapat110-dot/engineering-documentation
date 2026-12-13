@@ -86,6 +86,13 @@ nav:
                   - EXP-07B Nominal battery voltage: boost/experiment-07b.md
                   - EXP-07C Maximum battery voltage: boost/experiment-07c.md
                   - LTspice configuration: boost/experiment-07-setup.md
+              - EXP-08 Selected component verification:
+                  - Consolidated analysis: boost/experiment-08.md
+                  - EXP-08A Initial selected component operating point: boost/experiment-08a.md
+                  - EXP-08B Nominal battery voltage verification (3.7 V): boost/experiment-08b.md
+                  - EXP-08C Minimum battery voltage verification (3.0 V): boost/experiment-08c.md
+                  - EXP-08D Maximum battery voltage verification (4.2 V): boost/experiment-08d.md
+                  - LTspice configuration: boost/experiment-08-setup.md
       - MCU firmware: boost/firmware.md
       - Digital feedback control: boost/digital-control.md
       - Hardware implementation: boost/hardware.md

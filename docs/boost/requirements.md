@@ -1,5 +1,7 @@
 # Design requirements
 
+[EXP-08](experiment-08.md) meets the provisional band at three selected points. The 85% full-system requirement remains open with 4.74 mW of modeled headroom at minimum battery voltage.
+
 | Parameter | Value | Status |
 | --- | --- | --- |
 | Input voltage | 3.0 / 3.7 / 4.2 V, min / nominal / max | Design baseline. EXP-07 observed 2.759993 V at the converter with 3.0 V upstream and 200 mΩ. Supported terminal minimum is TBD. |
@@ -14,7 +16,7 @@
 | Inductor current ripple | ≤30% of average at rated load across the input range | Design target |
 | Operating mode at rated load | CCM | Design target |
 | Topology | Non-synchronous boost with planned MCU voltage feedback | Design baseline |
-| MCU, ADC reference, PWM resolution, and control update rate | STM32 NUCLEO candidate platform, exact model and timing TBD | Platform selection pending |
+| MCU, ADC reference, PWM resolution, and control update rate | NUCLEO-F446RE candidate, timing TBD | Platform selection pending |
 | Gate-driver auxiliary supply and protection thresholds | Regulated 5 V bench rail proposed. Integrated supply and thresholds TBD | Verification pending |
 | Ambient range and transient response limits | TBD | Acceptance criteria pending |
 | Final schematic, layout, and bill of materials | TBD | Candidate screening under way |
