@@ -1,3 +1,6 @@
 /site/
 /.venv/
 __pycache__/
+
+# Local proprietary EXP-08 subcircuit
+irlz44n.lib

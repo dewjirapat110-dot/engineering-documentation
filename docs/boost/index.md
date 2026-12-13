@@ -1,5 +1,7 @@
 # DC-DC Boost Converter
 
+**Preliminary Power Stage Steady-State Verification Complete — Detailed Schematic and Protection Design Next**
+
 The project studies a non-synchronous boost converter for a single-cell input. The design goal is to deliver 12 V at 250 mA and eventually regulate it with an MCU. The first prototype prioritizes through-hole candidates and a bench-supply bring-up.
 
 The converter combines a low-side N-channel MOSFET, an inductor, a Schottky rectifier, and input and output capacitors. An external gate driver interfaces with MCU PWM. A voltage divider feeds output voltage to the MCU ADC for closed-loop control.
@@ -7,8 +9,8 @@ The converter combines a low-side N-channel MOSFET, an inductor, a Schottky rect
 | Workstream | Status | Start here |
 | --- | --- | --- |
 | Requirements and analysis | Preliminary design baseline and hand calculations | [Design requirements](requirements.md) |
-| Component screening | Manufacturer part selection and model verification are next | [Component selection preparation](prototype-v1.md#component-selection-preparation) |
-| Circuit simulation | Rated points demonstrated in EXP-07. Efficiency at 3.0 V and 200 mΩ remains open | [Simulation experiments](experiments/index.md) |
+| Component screening | Preliminary candidates selected. Rating review pending | [Component selection preparation](prototype-v1.md#component-selection-preparation) |
+| Circuit simulation | Selected parts evaluated in EXP-08. Efficiency at 3.0 V and 200 mΩ remains open | [Simulation experiments](experiments/index.md) |
 | Firmware and control | Architecture and algorithms proposed; target and gains TBD | [MCU firmware](firmware.md) |
 | Prototype design | Preliminary rated operating points demonstrated in simulation | [Prototype V1 design](prototype-v1.md) |
 | Prototype validation | Assembly and bench experiments pending | [Experimental results](results.md) |

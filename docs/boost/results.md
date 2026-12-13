@@ -1,5 +1,7 @@
 # Experimental results
 
+[EXP-08](experiment-08.md) reports simulation results only. Bench measurements remain pending.
+
 All bench measurements for the documented revision are **Pending**. The criteria below are design targets or proposed checks. See the [simulation experiment log](experiments/index.md) for LTspice results.
 
 | Test | Conditions and data to record | Status |

@@ -19,24 +19,65 @@ The initial 82 µH model established boost operation. A duty sweep brought the o
 | [EXP-07A](../experiment-07a.md) | Minimum battery voltage | 2.997802 W and 84.618281% battery-to-load efficiency. Duty mapping unconfirmed. |
 | [EXP-07B](../experiment-07b.md) | Nominal battery voltage | 2.989088 W and 89.345784% battery-to-load efficiency. Duty mapping unconfirmed. |
 | [EXP-07C](../experiment-07c.md) | Maximum battery voltage | 2.995972 W and 91.231138% battery-to-load efficiency. Log confirms 67% duty. |
+| [EXP-08](../experiment-08.md) | Selected component verification | Near-rated operation at all three voltages. Only 4.74 mW remains at 3.0 V after modeled gate drive. |
 
 ## Roadmap
 
-1. **Mathematical modeling.** Completed at preliminary design level.
-2. **Preliminary component sizing.** Completed.
-3. **Exploratory open-loop simulation.** Completed at current scope.
-4. **Rated operating point verification.** Completed for the selected simulation points. Efficiency at 3.0 V with 200 mΩ remains unresolved.
-5. **Actual component selection and manufacturer model verification.** Next phase. [Component selection preparation](../prototype-v1.md#component-selection-preparation)
-6. **Detailed schematic and BOM.** Pending.
-7. **Startup, protection, electrical stress and tolerance verification.** Pending.
-8. **Prototype V1.0 open-loop bench testing.** Pending.
-9. **Prototype V1.1 STM32 PWM, ADC and closed-loop regulation.** Pending.
-10. **Prototype V1.2 integrated protection and auxiliary power.** Pending.
-11. **Hardware validation.** Pending.
+**Preliminary Power Stage Steady-State Verification Complete — Detailed Schematic and Protection Design Next**
+
+| Phase | Status |
+| --- | ---: |
+| Phase 01 - Design Requirements | Established |
+| Phase 02 - Mathematical Design | Completed |
+| Phase 03 - Preliminary Simulation | Completed |
+| Phase 04 - Preliminary Component Selection | Completed |
+| Phase 05 - MOSFET Model Integration | Completed |
+| Phase 06 - Selected Steady-State Verification | Completed |
+| Phase 07 - Schematic and Protection Design | Next |
+| Phase 08 - Hardware Prototype V1 | Pending |
+| Phase 09 - Open-Loop Hardware Verification | Pending |
+| Phase 10 - STM32 Digital Closed-Loop Control | Pending |
+| Phase 11 - Final System Validation | Pending |
+
+1. Verify exact candidate component datasheets.
+2. Complete the preliminary BOM review.
+3. Design the complete schematic.
+4. Design independent hardware overcurrent protection.
+5. Define undervoltage and overvoltage protection.
+6. Design voltage and current sensing interfaces.
+7. Design the gate-driver supply architecture.
+8. Establish safe startup and shutdown behavior.
+9. Prepare the hardware prototype.
+10. Conduct initial testing using a current-limited bench supply.
 
 ## Requirement verification
 
-The [design requirements](../requirements.md) define the targets. The latest evidence covers the three selected 48 Ω operating points with 200 mΩ assumed source resistance. See [EXP-07](../experiment-07.md) for the operating-point table and boundaries.
+[EXP-08](../experiment-08.md) covers three selected points at 48 Ω, nominal components and 200 mΩ assumed source resistance. The ±1% band remains provisional. See [requirements](../requirements.md) for the full-system boundary.
+
+| Requirement | EXP-08 status |
+| --- | ---: |
+| Approximately 12 V at selected rated operating points | Preliminary pass |
+| Provisional ±1% DC output tolerance | Pass at selected points |
+| Approximately 3 W output | Near-rated demonstrated |
+| Input ripple ≤30 mVpp | Simulation pass |
+| Output ripple ≤120 mVpp | Simulation pass |
+| Inductor current ripple ≤30% | Simulation pass |
+| CCM at selected operating points | Simulation pass |
+| Battery-to-load efficiency ≥85% | Preliminary pass |
+| Efficiency including modeled net gate-drive power ≥85% | Preliminary pass |
+| Full-system efficiency ≥85% | Pending |
+| Actual battery impedance | Pending |
+| Startup protection | Pending |
+| Component electrical and thermal ratings | Pending final review |
+| Closed-loop voltage regulation | Pending |
+| PCB and parasitic validation | Pending |
+| Hardware verification | Pending |
+
+### Historical evidence through EXP-07
+
+
+
+The [design requirements](../requirements.md) define the targets. The EXP-07 evidence covers the three selected 48 Ω operating points with 200 mΩ assumed source resistance. See [EXP-07](../experiment-07.md) for the operating-point table and boundaries.
 
 | Check | Result or remaining work | Status |
 | --- | --- | --- |
