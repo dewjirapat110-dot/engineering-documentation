@@ -1,5 +1,8 @@
 # EXP-07 LTspice configuration
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 [EXP-07](experiment-07.md) uses a fixed-duty, non-synchronous boost model at each battery voltage. The settings below are the documented experimental baseline. The recovered EXP-07C generated netlist confirms the topology, passive values, PWM settings and measurement directives for that run. Separate run files for EXP-07A and EXP-07B were unavailable. Component specifications and models remain subject to manufacturer verification.
 
 | Parameter | Value |

@@ -1,5 +1,8 @@
 # EXP-01 — Initial open-loop simulation
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 ## Objective
 
 Verify that the asynchronous boost stage raises 3.7 V to a higher DC voltage and quantify its initial operating point at the rated 48 Ω resistance.

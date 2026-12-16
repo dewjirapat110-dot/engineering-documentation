@@ -1,5 +1,8 @@
 # EXP-06A — Input source resistance analysis
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 ## Objective
 
 Measure how a finite battery source resistance affects input voltage ripple, DC voltage drop, output regulation, battery current ripple, capacitor current sharing, source loss and preliminary efficiency. This LTspice sweep was completed on December 10, 2026.

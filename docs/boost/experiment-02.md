@@ -1,5 +1,8 @@
 # EXP-02 — Duty-cycle optimization
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 ## Objective
 
 Find the tested duty that brings the 82 µH design closest to 12 V at nominal input.

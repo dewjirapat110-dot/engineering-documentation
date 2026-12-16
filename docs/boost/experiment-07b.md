@@ -1,5 +1,8 @@
 # EXP-07B — Nominal battery voltage
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 **Simulation date:** December 12, 2026
 
 ## Objective
@@ -79,4 +82,4 @@ The higher converter terminal voltage more than offsets the shorter on-time in t
 
 **Preliminary rated operating point verification passed. Full system efficiency remains unverified.**
 
-See the [consolidated analysis](experiment-07.md) for component selection implications and the [verification matrix](experiments/index.md#requirement-verification) for pending checks.
+See the [consolidated analysis](experiment-07.md) for component selection implications and the [verification matrix](verification.md) for pending checks.

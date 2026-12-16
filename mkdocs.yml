@@ -57,20 +57,19 @@ extra_javascript:
 nav:
   - Home: index.md
   - DC-DC Boost Converter:
-      - Project overview: boost/index.md
-      - Design requirements: boost/requirements.md
-      - Preliminary Prototype V1 design: boost/prototype-v1.md
-      - Operating principles: boost/operating-principles.md
-      - Mathematical derivations: boost/derivations.md
-      - Component selection:
-          - Inductor: boost/inductor.md
-          - Capacitors: boost/capacitors.md
-          - MOSFET: boost/mosfet.md
-          - Diode: boost/diode.md
-      - LTspice simulation:
-          - Overview: boost/simulation.md
-          - Simulation experiments:
-              - Experiment index: boost/experiments/index.md
+      - Project Overview: boost/index.md
+      - Part I — Learning & Design Exploration:
+          - Learning Objectives: boost/learning.md
+          - Operating Principles: boost/operating-principles.md
+          - Mathematical Derivations: boost/derivations.md
+          - Component Selection Theory:
+              - Inductor: boost/inductor.md
+              - Capacitors: boost/capacitors.md
+              - MOSFET: boost/mosfet.md
+              - Diode: boost/diode.md
+          - Exploratory Simulations:
+              - Experiment Index: boost/experiments/index.md
+              - LTspice Configuration: boost/simulation.md
               - EXP-01 Initial open-loop simulation: boost/experiment-01.md
               - EXP-02 Duty-cycle optimization: boost/experiment-02.md
               - EXP-03 Inductance optimization: boost/experiment-03.md
@@ -86,6 +85,14 @@ nav:
                   - EXP-07B Nominal battery voltage: boost/experiment-07b.md
                   - EXP-07C Maximum battery voltage: boost/experiment-07c.md
                   - LTspice configuration: boost/experiment-07-setup.md
+          - Engineering Lessons Learned: boost/lessons.md
+      - Part II — Product Engineering Design:
+          - Design Requirements: boost/requirements.md
+          - Development Roadmap: boost/roadmap.md
+          - Preliminary Prototype V1: boost/prototype-v1.md
+          - Component Selection and BOM: boost/bom.md
+          - Design Verification:
+              - Verification Matrix: boost/verification.md
               - EXP-08 Selected component verification:
                   - Consolidated analysis: boost/experiment-08.md
                   - EXP-08A Initial selected component operating point: boost/experiment-08a.md
@@ -93,7 +100,9 @@ nav:
                   - EXP-08C Minimum battery voltage verification (3.0 V): boost/experiment-08c.md
                   - EXP-08D Maximum battery voltage verification (4.2 V): boost/experiment-08d.md
                   - LTspice configuration: boost/experiment-08-setup.md
-      - MCU firmware: boost/firmware.md
-      - Digital feedback control: boost/digital-control.md
-      - Hardware implementation: boost/hardware.md
-      - Experimental results: boost/results.md
+          - Detailed Schematic: boost/schematic.md
+          - Protection Design: boost/protection.md
+          - Hardware Implementation: boost/hardware.md
+          - MCU Firmware: boost/firmware.md
+          - Digital Feedback Control: boost/digital-control.md
+          - Experimental Results: boost/results.md

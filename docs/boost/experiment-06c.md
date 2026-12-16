@@ -1,5 +1,8 @@
 # EXP-06C — Input capacitor ESR sensitivity
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 **Status:** Completed simulation · December 11, 2026
 
 ## Objective

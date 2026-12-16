@@ -1,5 +1,7 @@
 # Capacitor selection
 
+These calculations and early candidates document exploratory sizing. See the [Prototype V1 BOM](bom.md) for current candidates and model assumptions.
+
 ## Output capacitor
 
 During the MOSFET on interval, the output capacitor supplies the load and loses charge $I_\mathrm{out}DT_s$. Using $\Delta Q=C\,\Delta V$ gives

@@ -1,5 +1,7 @@
 # Digital feedback control
 
+**Proposed design.** Plant modeling, implementation and stability verification remain pending.
+
 The [EXP-08](experiment-08.md) commands are steady-state references only. Verify a ramped startup and fault recovery separately.
 
 [EXP-06D](experiment-06d.md) shows output voltage droop as load increases at fixed duty. [EXP-07](experiment-07.md) demonstrates near-rated output with duty adjusted at each tested battery voltage. Prototype V1.1 will implement PWM and ADC-based feedback on the candidate STM32 NUCLEO platform. NUCLEO-F446RE is the preliminary candidate. See [gate-drive architecture](hardware.md#gate-drive-architecture) for the power-stage interface.

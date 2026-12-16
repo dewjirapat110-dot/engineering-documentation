@@ -1,5 +1,8 @@
 # EXP-03 — Inductance optimization
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 ## Objective
 
 Identify an inductance that satisfies the 30% ripple criterion with margin at nominal input and rated load.
