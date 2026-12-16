@@ -1,12 +1,12 @@
 # Preliminary Prototype V1 design
 
-**Preliminary Power Stage Steady-State Verification Complete — Detailed Schematic and Protection Design Next**
+**Preliminary steady-state checks complete at the three selected [EXP-08 points](experiment-08.md).** Next steps are [schematic](schematic.md) and [protection design](protection.md).
 
 Fabrication and battery-powered operation are pending approval.
 
 ## Established requirements
 
-The [design requirements](requirements.md) define the 3.0–4.2 V battery range (3.7 V nominal) and 12 V, 3 W rated operating point (250 mA into 48 Ω) at 100 kHz. They also define the efficiency, ripple and CCM targets. The [verification matrix](experiments/index.md#requirement-verification) tracks simulation evidence and outstanding checks.
+The [design requirements](requirements.md) define the 3.0–4.2 V battery range (3.7 V nominal) and 12 V, 3 W rated operating point (250 mA into 48 Ω) at 100 kHz. They also define the efficiency, ripple and CCM targets. The [verification matrix](verification.md) tracks simulation evidence and outstanding checks.
 
 ## Preliminary design decisions
 
@@ -23,6 +23,8 @@ The [design requirements](requirements.md) define the 3.0–4.2 V battery range 
 | Initial driver supply | Independent regulated 5 V bench rail, subject to datasheet and gate-drive verification |
 
 ## Component candidates
+
+See the [BOM and simulation assumptions](bom.md) for the distinction between candidates and models.
 
 | Component | Manufacturer | Part Number | Quantity | Manufacturer review |
 | --- | ---: | ---: | ---: | ---: |
@@ -65,4 +67,4 @@ Historical basis. Use the [observed EXP-07 extrema](experiment-07.md#observed-ex
 | Gate driver | Supply range, STM32 logic compatibility, peak source and sink currents, gate charge capability, propagation delay, dissipation and auxiliary input power. |
 | Battery and input source | Actual source resistance and load sag, discharge capability, minimum permitted terminal voltage, protection behavior and wiring and connector resistance. |
 
-See [measured branch losses](experiment-08.md#power-accounting) and the [roadmap](experiments/index.md#roadmap).
+See [measured branch losses](experiment-08.md#power-accounting) and the [roadmap](roadmap.md).

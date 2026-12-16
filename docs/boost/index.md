@@ -1,20 +1,15 @@
 # DC-DC Boost Converter
 
-**Preliminary Power Stage Steady-State Verification Complete — Detailed Schematic and Protection Design Next**
+The project aims to supply 12 V at 250 mA from a 3.0–4.2 V cell using a non-synchronous boost stage and planned digital voltage feedback.
 
-The project studies a non-synchronous boost converter for a single-cell input. The design goal is to deliver 12 V at 250 mA and eventually regulate it with an MCU. The first prototype prioritizes through-hole candidates and a bench-supply bring-up.
+**Current status.** [EXP-08](experiment-08.md) completed preliminary steady-state checks at three selected open-loop points. [Detailed schematic](schematic.md) and [protection design](protection.md) come next. Hardware tests, closed-loop stability and full-system efficiency remain open.
 
-The converter combines a low-side N-channel MOSFET, an inductor, a Schottky rectifier, and input and output capacitors. An external gate driver interfaces with MCU PWM. A voltage divider feeds output voltage to the MCU ADC for closed-loop control.
+## [Part I — Learning & Design Exploration](learning.md)
 
-| Workstream | Status | Start here |
-| --- | --- | --- |
-| Requirements and analysis | Preliminary design baseline and hand calculations | [Design requirements](requirements.md) |
-| Component screening | Preliminary candidates selected. Rating review pending | [Component selection preparation](prototype-v1.md#component-selection-preparation) |
-| Circuit simulation | Selected parts evaluated in EXP-08. Efficiency at 3.0 V and 200 mΩ remains open | [Simulation experiments](experiments/index.md) |
-| Firmware and control | Architecture and algorithms proposed; target and gains TBD | [MCU firmware](firmware.md) |
-| Prototype design | Preliminary rated operating points demonstrated in simulation | [Prototype V1 design](prototype-v1.md) |
-| Prototype validation | Assembly and bench experiments pending | [Experimental results](results.md) |
+First-principles calculations predicted voltage gain and ripple. [EXP-01 through EXP-07](experiments/index.md) explored sensitivity to duty, component values, source resistance and load. Their approximate models helped identify what to measure and which parts to investigate. The [lessons learned](lessons.md) explain which findings transfer to a new model.
 
-See the [project roadmap](experiments/index.md#roadmap) for pre-hardware verification and prototype milestones.
+## [Part II — Product Engineering Design](requirements.md)
 
-The baseline follows the 12 V, 3 W project design notes. Values marked **TBD** require a decision. Tests marked **Pending** require execution and a recorded result.
+[Prototype V1](prototype-v1.md) pairs commercial candidates with an updated simulation configuration. The [verification matrix](verification.md) starts with EXP-08 and tracks the evidence still needed. At minimum battery voltage, only 4.74 mW remains for additional losses under the modeled 85% efficiency target.
+
+Follow the [roadmap](roadmap.md) from component review to [bench testing](results.md).

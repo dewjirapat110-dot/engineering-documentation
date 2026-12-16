@@ -1,5 +1,7 @@
 # MOSFET selection
 
+These calculations and early candidates document exploratory sizing. See the [Prototype V1 BOM](bom.md) for current candidates and model assumptions.
+
 The low-side N-channel MOSFET carries inductor current while on and blocks roughly the output voltage plus the diode's forward drop while off. The blocking rating also needs margin above the measured switch-node overshoot.
 
 | Criterion | Selection check |

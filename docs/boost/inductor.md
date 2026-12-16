@@ -1,5 +1,7 @@
 # Inductor selection
 
+These calculations and early candidates document exploratory sizing. See the [Prototype V1 BOM](bom.md) for current candidates and model assumptions.
+
 The inductor sets the slope of the switch current. Too little effective inductance raises ripple and peak current. Excess inductance can add winding loss or size and can reduce the frequency of the boost converter's right-half-plane zero.
 
 For the design ripple limit $r=0.30$, solve the on-time ripple equation for effective inductance:

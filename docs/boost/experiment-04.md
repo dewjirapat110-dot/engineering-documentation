@@ -1,5 +1,8 @@
 # EXP-04 — Input-voltage range verification
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 ## Objective
 
 Check voltage, ripple and CCM for the 150 µH candidate at 3.0, 3.7 and 4.2 V input under a 48 Ω load.

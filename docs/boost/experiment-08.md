@@ -1,5 +1,8 @@
 # EXP-08 — Selected component verification
 
+!!! info "Component-Based Design Verification"
+    EXP-08 uses the selected-component configuration to guide preliminary prototype decisions. Open-loop simulations cannot establish hardware performance or final approval.
+
 **Simulation date:** December 13, 2026
 
 Can the preliminary parts sustain near-rated operation at the three battery voltages? The working hypothesis was that adjusting duty for source sag and revised device drops would restore the 12 V target while preserving CCM and ripple margin.
@@ -134,7 +137,7 @@ This estimate excludes core loss, semiconductor heating and temperature dependen
 
 EXP-08 demonstrates preliminary near-rated steady-state operation at the three selected battery voltages using the updated component models. The results support proceeding to detailed schematic and protection design. Full-system efficiency, component rating approval, startup protection, and hardware performance remain unverified.
 
-See the [Prototype V1 baseline](prototype-v1.md) and [verification matrix](experiments/index.md#requirement-verification).
+See the [Prototype V1 baseline](prototype-v1.md) and [verification matrix](verification.md).
 
 <!-- Reserved for images/exp-08-efficiency-comparison.png -->
 <!-- Reserved for images/exp-08-power-loss-distribution.png -->

@@ -1,5 +1,8 @@
 # EXP-08 LTspice configuration
 
+!!! info "Component-Based Design Verification"
+    EXP-08 uses the selected-component configuration to guide preliminary prototype decisions. Open-loop simulations cannot establish hardware performance or final approval.
+
 **Simulation date:** December 13, 2026
 
 Reconstruct the four open-loop cases for [EXP-08](experiment-08.md). The working hypothesis is that retuning duty can recover near-rated output with updated losses. The available records are measurement tables and netlist text. Original run files (.asc, .raw and .log) were unavailable for independent replay. No simulation was rerun for this report.

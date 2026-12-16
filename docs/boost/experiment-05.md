@@ -1,5 +1,8 @@
 # EXP-05 — Inductance tolerance analysis
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 ## Objective
 
 Evaluate the 150 µH candidate at nominal inductance and at ±10% across the three specified input voltages. This LTspice sweep was completed on December 10, 2026.

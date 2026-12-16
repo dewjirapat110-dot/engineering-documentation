@@ -1,5 +1,8 @@
 # EXP-07 — Rated operating point verification
 
+!!! note "Learning and Design Exploration"
+    This investigation develops design intuition and simulation methods. Numerical results depend on the models and conditions used here. See [EXP-08](experiment-08.md) for preliminary Prototype V1 verification.
+
 **Simulation date:** December 12, 2026
 
 [EXP-06A](experiment-06a.md) established how source sag reduces delivered power at a battery-based duty command. [EXP-06D](experiment-06d.md) quantified fixed-duty droop across resistive loads. EXP-07 adjusts duty independently at 3.0, 3.7 and 4.2 V upstream to recover approximately 12 V and 3 W into 48 Ω with 200 mΩ modeled source resistance. The cases use the same [passive baseline and measurement window](experiment-07-setup.md).
@@ -109,4 +112,4 @@ These extrema apply to the three selected nominal-component operating points wit
 
 ## Verification status
 
-All three points deliver approximately 3 W, meet the provisional 12 V ±1% evaluation band and pass the modeled ripple and CCM targets. Formal DC regulation tolerance is TBD. The [verification matrix](experiments/index.md#requirement-verification) records the minimum-battery efficiency failure and pending component, startup, overload, tolerance, control and hardware tests.
+All three points deliver approximately 3 W, meet the provisional 12 V ±1% evaluation band and pass the modeled ripple and CCM targets. Formal DC regulation tolerance is TBD. The [verification matrix](verification.md) records the minimum-battery efficiency failure and pending component, startup, overload, tolerance, control and hardware tests.

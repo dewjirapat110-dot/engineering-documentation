@@ -1,5 +1,7 @@
 # Diode selection
 
+These calculations and early candidates document exploratory sizing. See the [Prototype V1 BOM](bom.md) for current candidates and model assumptions.
+
 The diode blocks the output during the MOSFET on interval. During the off interval it carries the inductor-current pulse. Its cycle average equals the output current and its repetitive peak is approximately $I_{L,\mathrm{pk}}$ in CCM.
 
 | Criterion | Selection check |

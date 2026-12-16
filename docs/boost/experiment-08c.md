@@ -1,5 +1,8 @@
 # EXP-08C — Minimum battery voltage verification (3.0 V)
 
+!!! info "Component-Based Design Verification"
+    EXP-08 uses the selected-component configuration to guide preliminary prototype decisions. Open-loop simulations cannot establish hardware performance or final approval.
+
 **Simulation date:** December 13, 2026
 
 ## Objective and hypothesis
@@ -49,6 +52,6 @@ Select step 2 (77.0%). Only this step meets the band. The input falls to 2.762 V
 
 Every listed case meets the 30 mVpp input, 120 mVpp output and 30% current ripple limits. Positive minimum current confirms CCM. Battery efficiency exceeds 85% before auxiliary loads. Fixed duty and nominal components with a resistive source cannot establish regulation, startup safety or hardware performance.
 
-See the [combined loss and startup analysis](experiment-08.md) and [verification matrix](experiments/index.md#requirement-verification).
+See the [combined loss and startup analysis](experiment-08.md) and [verification matrix](verification.md).
 
 <!-- Reserved for images/exp-08c-output-voltage.png -->
