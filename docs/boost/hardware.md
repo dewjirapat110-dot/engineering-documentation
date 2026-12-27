@@ -1,6 +1,6 @@
 # Hardware implementation
 
-[EXP-08](experiment-08.md#startup-and-overshoot) sets the preliminary stress references. Next, design independent current limiting, undervoltage and overvoltage protection, sensing, the TC4420CPA supply and controlled startup and shutdown.
+[EXP-09](experiment-09.md#inductance-margin-and-startup) sets the preliminary stress references. Next, design independent current limiting, undervoltage and overvoltage protection, sensing, the TC4420CPA supply and controlled startup and shutdown.
 
 See the [Prototype V1 preliminary review status](prototype-v1.md). The final schematic, layout and assembly are TBD.
 

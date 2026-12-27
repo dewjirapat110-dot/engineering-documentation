@@ -2,10 +2,10 @@
 
 **Preliminary.** The [Prototype V1 component table](prototype-v1.md#component-candidates) records quantities, ordering references and datasheet links. No release for fabrication has been issued.
 
-| Candidate | Representation in [EXP-08](experiment-08-setup.md) | Review still needed |
+| Candidate | Representation in [EXP-09](experiment-09-setup.md) | Review still needed |
 | --- | --- | --- |
 | Molicel INR-18650-P28A | DC source with 20 mΩ cell estimate and assumed 180 mΩ path | Cell and installed path impedance under load |
-| Bourns 1140-151K-RC | 150 µH with 40 mΩ DCR | Bias, saturation, core loss and temperature |
+| [Bourns 2114-H-RC](experiment-09.md#component-decision) | 150 µH with 62 mΩ DCR | Bias, saturation, core loss and temperature |
 | IRLZ44N | MODPEX SPICE3 subcircuit replaces the EXP-07 approximate VDMOS | Manufacturer provenance unconfirmed. Check switching and conduction at the intended drive |
 | Diotec MBR360 | LTspice MBRS360 proxy | Forward drop, pulse ratings and thermal margin |
 | Nichicon RNS1C470MDS1JX | 2 × 47 µF with 42 mΩ each | Exact suffix and ESR |

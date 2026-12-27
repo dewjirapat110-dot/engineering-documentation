@@ -1,6 +1,6 @@
 # Design requirements
 
-[EXP-08](experiment-08.md) meets the provisional band at three selected points. The 85% full-system requirement remains open with 4.74 mW of modeled headroom at minimum battery voltage.
+[EXP-09](experiment-09.md) meets the provisional voltage band at three selected duties. At 3.0 V, partial efficiency is 84.363% and the auxiliary budget is −26.40 mW.
 
 | Parameter | Value | Status |
 | --- | --- | --- |
@@ -9,8 +9,8 @@
 | Rated output power | 3 W | Design baseline |
 | Rated output current and resistive load | 250 mA and 48 Ω | Derived from the baseline |
 | Switching frequency | 100 kHz (10 µs period) | Design baseline |
-| Efficiency at rated load | ≥85%, including auxiliary and MCU power | EXP-08 excludes actual auxiliary consumption. Full-system validation is pending. |
-| DC output regulation | 12 V target at rated load across the input range | Formal tolerance TBD. EXP-08 evaluates against a provisional ±1% band. |
+| Efficiency at rated load | ≥85%, including auxiliary and MCU power | EXP-09 excludes actual auxiliary consumption. Full-system validation is pending. |
+| DC output regulation | 12 V target at rated load across the input range | Formal tolerance TBD. EXP-09 evaluates against a provisional ±1% band. |
 | Output ripple | ≤120 mV peak-to-peak at rated load | Design target |
 | Input ripple | ≤30 mV peak-to-peak at converter terminals | Design target |
 | Inductor current ripple | ≤30% of average at rated load across the input range | Design target |

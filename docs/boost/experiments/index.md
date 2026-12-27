@@ -26,7 +26,7 @@ The [development roadmap](../roadmap.md) continues from exploration to prototype
 
 ## Requirement verification
 
-See the [verification matrix](../verification.md) for current evidence and [EXP-08](../experiment-08.md) for selected-component results.
+Continue to [EXP-08](../experiment-08.md) and [EXP-09 cost optimization](../experiment-09.md) for component verification. See the [verification matrix](../verification.md).
 
 ### Historical evidence through EXP-07
 

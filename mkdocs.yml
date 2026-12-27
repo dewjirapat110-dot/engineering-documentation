@@ -100,6 +100,13 @@ nav:
                   - EXP-08C Minimum battery voltage verification (3.0 V): boost/experiment-08c.md
                   - EXP-08D Maximum battery voltage verification (4.2 V): boost/experiment-08d.md
                   - LTspice configuration: boost/experiment-08-setup.md
+              - EXP-09 Cost-optimized inductor verification:
+                  - Consolidated analysis: boost/experiment-09.md
+                  - EXP-09A Inductance sensitivity: boost/experiment-09a.md
+                  - EXP-09B Maximum battery voltage (4.2 V): boost/experiment-09b.md
+                  - EXP-09C Minimum battery voltage (3.0 V): boost/experiment-09c.md
+                  - EXP-09D Nominal battery voltage (3.7 V): boost/experiment-09d.md
+                  - LTspice configuration: boost/experiment-09-setup.md
           - Detailed Schematic: boost/schematic.md
           - Protection Design: boost/protection.md
           - Hardware Implementation: boost/hardware.md

@@ -1,6 +1,6 @@
 # Verification matrix
 
-**Preliminary steady-state checks are complete at three selected points.** [EXP-08B](experiment-08b.md), [EXP-08C](experiment-08c.md) and [EXP-08D](experiment-08d.md) use 3.7, 3.0 and 4.2 V respectively, with a 48 Ω load, 100 kHz PWM, nominal components, 200 mΩ assumed source resistance and 27 °C. Duty was selected separately at each voltage.
+**Overall verification remains open.** [EXP-09](experiment-09.md) meets the provisional voltage band at three selected duties. At 3.0 V, partial efficiency is 84.363% and the auxiliary budget is −26.40 mW.
 
 | Evidence category | Meaning |
 | --- | --- |
@@ -13,6 +13,25 @@
 [EXP-01–07](experiments/index.md#historical-evidence-through-exp-07) established the ripple screening method and highlighted source losses. EXP-07A reached 84.618281% battery-to-load efficiency against 85% before auxiliaries. These historical checks remain specific to their models.
 
 ## Design Simulation Evidence
+
+### EXP-09 selected points
+
+[EXP-09B–D](experiment-09.md#selected-operating-points) use 48 Ω at 27 °C. PASS applies only to these simulated points.
+
+| Requirement | Result at selected operating points | Status |
+|---|---|---|
+| Provisional output voltage regulation ±1% | Maximum absolute error 0.721% | PASS |
+| Input ripple ≤30 mV | Maximum 3.73 mV | PASS |
+| Output ripple ≤120 mV | Maximum 96.13 mV | PASS |
+| Inductor ripple ≤30% | Maximum 22.67% | PASS |
+| CCM operation | Positive minimum current at all selected points | PASS |
+| Inductor thermal current screening | Maximum RMS current 1.170 A | Preliminary pass |
+| Full-system efficiency ≥85% | Partial efficiency fails at 3.0 V; actual auxiliary load unmeasured | OPEN / FAIL at 3.0 V |
+| Startup current protection | Maximum 5.515 A at selected operating points; 6.890 A in sensitivity tests | UNVERIFIED |
+| Core saturation | Nonlinear model unavailable | UNVERIFIED |
+| Hardware measurements | Not performed | PENDING |
+
+### EXP-08 baseline
 
 Each row uses [EXP-08 selected points](experiment-08.md#selected-operating-points) unless a separate run is identified. See the [configuration](experiment-08-setup.md) for measurement windows.
 

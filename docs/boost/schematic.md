@@ -1,6 +1,6 @@
 # Detailed schematic
 
-**Pending.** The [EXP-08 netlist](experiment-08-setup.md) documents the simulation circuit. A fabrication schematic has yet to be reviewed.
+**Pending.** The [EXP-09 netlist](experiment-09-setup.md) documents the simulation circuit. A fabrication schematic has yet to be reviewed.
 
 | Circuit block | V1 design input | Decision to document |
 | --- | --- | --- |

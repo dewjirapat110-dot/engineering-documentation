@@ -1,6 +1,6 @@
 # Preliminary Prototype V1 design
 
-**Preliminary steady-state checks complete at the three selected [EXP-08 points](experiment-08.md).** Next steps are [schematic](schematic.md) and [protection design](protection.md).
+**Procurement only.** [EXP-09](experiment-09.md) selects the 2114-H-RC. Complete [schematic](schematic.md), soft-start and independent [overcurrent protection](protection.md) before testing.
 
 Fabrication and battery-powered operation are pending approval.
 
@@ -29,7 +29,7 @@ See the [BOM and simulation assumptions](bom.md) for the distinction between can
 | Component | Manufacturer | Part Number | Quantity | Manufacturer review |
 | --- | ---: | ---: | ---: | ---: |
 | Battery | [Molicel](https://www.molicel.com/wp-content/uploads/INR18650P28A-V1-80093.pdf) | INR-18650-P28A | 1 | 2.8 Ah typical, 20 mΩ DC at 10 A for 1 s |
-| Inductor | [Bourns](https://www.bourns.com/docs/product-datasheets/1140_series.pdf) | 1140-151K-RC | 1 | 150 µH, 40 mΩ DCR catalog entry |
+| Inductor | [Bourns](https://www.bourns.com/docs/product-datasheets/2100_series.pdf) | 2114-H-RC | 1 | 150 µH, 62 mΩ DCR catalog entry |
 | MOSFET | [Infineon](https://www.infineon.com/part/IRLZ44N) | IRLZ44N / IRLZ44NPbF | 1 | IRLZ44NPBF ordering code, 55 V |
 | Schottky diode | [Diotec](https://diotec.com/request/datasheet/mbr360.pdf) | MBR360 | 1 | 60 V, 3 A under specified conditions |
 | Input capacitor | [Nichicon](https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-rns.pdf) | RNS1C470MDS1JX | 2 | RNS series. Exact suffix and 42 mΩ pending |
@@ -37,7 +37,7 @@ See the [BOM and simulation assumptions](bom.md) for the distinction between can
 | Gate driver | [Microchip](https://www.microchip.com/en-us/product/tc4420) | TC4420CPA | 1 | TC4420 family. Confirm CPA package and drive ratings |
 | MCU development board | [STMicroelectronics](https://www.st.com/en/evaluation-tools/nucleo-f446re.html) | NUCLEO-F446RE | 1 | Board identity confirmed. Power draw pending |
 
-Availability, exact ordering variants, operating conditions, protection and hardware tests remain open. The BOM is preliminary. The [EXP-08 configuration](experiment-08-setup.md) uses 40 mΩ winding resistance, 42 mΩ per input capacitor and 130 mΩ per output capacitor.
+Availability, exact ordering variants, operating conditions, protection and hardware tests remain open. The BOM is preliminary. The [EXP-09 configuration](experiment-09-setup.md) uses 62 mΩ winding resistance, 42 mΩ per input capacitor and 130 mΩ per output capacitor.
 
 ## Selected simulation references
 

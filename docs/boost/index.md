@@ -2,7 +2,7 @@
 
 The project aims to supply 12 V at 250 mA from a 3.0–4.2 V cell using a non-synchronous boost stage and planned digital voltage feedback.
 
-**Current status.** [EXP-08](experiment-08.md) completed preliminary steady-state checks at three selected open-loop points. [Detailed schematic](schematic.md) and [protection design](protection.md) come next. Hardware tests, closed-loop stability and full-system efficiency remain open.
+**Current status.** [EXP-09](experiment-09.md) meets the provisional voltage band at three selected duties. At 3.0 V, partial efficiency is 84.363% and the auxiliary budget is −26.40 mW.
 
 ## [Part I — Learning & Design Exploration](learning.md)
 
@@ -10,6 +10,6 @@ First-principles calculations predicted voltage gain and ripple. [EXP-01 through
 
 ## [Part II — Product Engineering Design](requirements.md)
 
-[Prototype V1](prototype-v1.md) pairs commercial candidates with an updated simulation configuration. The [verification matrix](verification.md) starts with EXP-08 and tracks the evidence still needed. At minimum battery voltage, only 4.74 mW remains for additional losses under the modeled 85% efficiency target.
+[Prototype V1](prototype-v1.md) retains the 2114-H-RC for procurement. Complete the [schematic](schematic.md) and [protection design](protection.md) before testing. The [verification matrix](verification.md) tracks open requirements.
 
 Follow the [roadmap](roadmap.md) from component review to [bench testing](results.md).

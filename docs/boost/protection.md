@@ -1,6 +1,6 @@
 # Protection design
 
-**Pending.** [EXP-08 startup observations](experiment-08.md#startup-and-overshoot) include a simulated inductor peak of about 5.65 A. Normal simulator initialization leaves cold starts, battery connection and restart unverified. The peak is a review input. Trip settings remain TBD.
+**Pending.** [EXP-09 startup](experiment-09.md#inductance-margin-and-startup) reached 5.515 A at selected duties and 6.890 A during sensitivity testing. Design soft-start and independent hardware overcurrent protection before testing. Cold start, connection, restart and trip settings remain open.
 
 | Condition | Design decision | Evidence needed |
 | --- | --- | --- |

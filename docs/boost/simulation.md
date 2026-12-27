@@ -1,6 +1,6 @@
 # LTspice simulation
 
-[EXP-08](experiment-08.md) uses a MODPEX subcircuit and revised passives. See the [reproduction setup](experiment-08-setup.md) for model dependencies and measurement directives.
+[EXP-09](experiment-09.md) retains the EXP-08 MODPEX subcircuit and changes winding resistance. See the [reproduction setup](experiment-09-setup.md) for model dependencies and measurement directives.
 
 The [experiment log](experiments/index.md) covers exploratory tests through EXP-07C. See the [EXP-07 setup](experiment-07-setup.md) for the rated-point baseline and integrated power measurements. The table below summarizes the earlier baseline. Each experiment records overrides to source, capacitance, ESR, duty and load. Reviewed LTspice project files, startup and transient checks, and system efficiency verification remain pending.
 
